@@ -1,4 +1,5 @@
-:root{--bg:#0d1420;--panel:#141d2b;--ink:#e6e9ef;--muted:#9aa6b8;--accent:#c9a46a;--line:#2a3648}
+/* 2026-12-01: 「너무 어둡다」는 평에 밝은 종이색으로 바꿈(서연 선택) */
+:root{--bg:#f7f3ea;--panel:#eee5d3;--ink:#2b2621;--muted:#7d7367;--accent:#9b6a2c;--line:#ddd2bd;--quote:#3b342d;--strong:#111}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Serif KR',serif;line-height:1.95;font-size:17px;word-break:keep-all}
@@ -10,7 +11,7 @@ main{max-width:620px;margin:0 auto;padding:28px 20px 64px}
 .cond{font-family:'Noto Sans KR',sans-serif;font-size:13px;color:var(--accent);margin:0 0 26px;letter-spacing:.04em}
 h1{font-size:27px;line-height:1.4;margin:42px 0 0;font-weight:700;text-align:center;color:var(--accent)}
 article p{margin:0 0 1.15em}
-blockquote{margin:1.4em 0;padding:14px 16px;background:var(--panel);border-left:3px solid var(--accent);font-family:'Noto Sans KR',sans-serif;font-size:15px;line-height:1.8;color:#d7dce5}
-strong{color:#fff}
+blockquote{margin:1.4em 0;padding:14px 16px;background:var(--panel);border-left:3px solid var(--accent);font-family:'Noto Sans KR',sans-serif;font-size:15px;line-height:1.8;color:var(--quote)}
+strong{color:var(--strong)}
 .end{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;font-family:'Noto Sans KR',sans-serif}
 @media (min-width:660px){.art{margin:24px 0 0}.art img{border-radius:6px}}
