@@ -3,13 +3,14 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Serif KR',serif;line-height:1.95;font-size:17px;word-break:keep-all}
 main{max-width:620px;margin:0 auto;padding:28px 20px 64px}
-.kicker{font-family:'Noto Sans KR',sans-serif;font-size:12.5px;letter-spacing:.08em;color:var(--muted);margin:0 0 18px}
-.art{margin:0 -20px 26px}
+.kicker{font-family:'Noto Sans KR',sans-serif;font-size:12.5px;letter-spacing:.08em;color:var(--muted);margin:0 0 6px}
+.label{font-family:'Noto Sans KR',sans-serif;font-size:20px;font-weight:500;margin:0 0 4px}
+.art{margin:22px -20px 0}
 .art img{display:block;width:100%;height:auto}
-.cond{font-family:'Noto Sans KR',sans-serif;font-size:13px;color:var(--accent);margin:0 0 4px;letter-spacing:.04em}
-h1{font-size:27px;line-height:1.4;margin:0 0 28px;font-weight:700}
+.cond{font-family:'Noto Sans KR',sans-serif;font-size:13px;color:var(--accent);margin:0 0 26px;letter-spacing:.04em}
+h1{font-size:27px;line-height:1.4;margin:42px 0 0;font-weight:700;text-align:center;color:var(--accent)}
 article p{margin:0 0 1.15em}
 blockquote{margin:1.4em 0;padding:14px 16px;background:var(--panel);border-left:3px solid var(--accent);font-family:'Noto Sans KR',sans-serif;font-size:15px;line-height:1.8;color:#d7dce5}
 strong{color:#fff}
 .end{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;font-family:'Noto Sans KR',sans-serif}
-@media (min-width:660px){.art{margin:0 0 30px}.art img{border-radius:6px}}
+@media (min-width:660px){.art{margin:24px 0 0}.art img{border-radius:6px}}
