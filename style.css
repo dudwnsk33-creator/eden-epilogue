@@ -13,5 +13,7 @@ h1{font-size:27px;line-height:1.4;margin:42px 0 0;font-weight:700;text-align:cen
 article p{margin:0 0 1.15em}
 blockquote{margin:1.4em 0;padding:14px 16px;background:var(--panel);border-left:3px solid var(--accent);font-family:'Noto Sans KR',sans-serif;font-size:15px;line-height:1.8;color:var(--quote)}
 strong{color:var(--strong)}
+article ul{margin:0 0 1.15em;padding-left:1.2em}
+article li{margin:0 0 .4em}
 .end{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;font-family:'Noto Sans KR',sans-serif}
 @media (min-width:660px){.art{margin:24px 0 0}.art img{border-radius:6px}}
