@@ -1,19 +1,21 @@
-/* 2026-12-01: 「너무 어둡다」는 평에 밝게 → 같은 날 연한 하늘색(A안)으로(서연 선택). 제목·판정 줄·인용 선은 짙은 파랑 */
-:root{--bg:#eef6fc;--panel:#dcebf7;--ink:#1f2b38;--muted:#5f7387;--accent:#2d6a9a;--line:#cddfee;--quote:#26384a;--strong:#0e1a26}
+/* 2027-01-02: 하늘색(2026-12-01) 대신 새 표지 디자인(아이보리 종이·남색·붉은색 하나)에 맞춤. 글꼴은 설정서와 같은 본고딕, 제목은 표지와 같은 함렛. 맨 아래는 표지처럼 물에 비친 꽃 */
+:root{--bg:#f3eee4;--panel:#e8e0d2;--ink:#23273a;--muted:#65636b;--accent:#b52a2e;--navy:#171b30;--line:#d3c9b9}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Serif KR',serif;line-height:1.95;font-size:17px;word-break:keep-all}
-main{max-width:620px;margin:0 auto;padding:28px 20px 64px}
-.kicker{font-family:'Noto Sans KR',sans-serif;font-size:12.5px;letter-spacing:.08em;color:var(--muted);margin:0 0 6px}
-.label{font-family:'Noto Sans KR',sans-serif;font-size:20px;font-weight:500;margin:0 0 4px}
-.art{margin:22px -20px 0}
-.art img{display:block;width:100%;height:auto}
-.cond{font-family:'Noto Sans KR',sans-serif;font-size:13px;color:var(--accent);margin:0 0 26px;letter-spacing:.04em}
-h1{font-size:27px;line-height:1.4;margin:42px 0 0;font-weight:700;text-align:center;color:var(--accent)}
+html{-webkit-text-size-adjust:100%;background:var(--navy)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',sans-serif;line-height:1.9;font-size:16.5px;word-break:keep-all}
+main{max-width:620px;margin:0 auto;padding:30px 22px 46px}
+.kicker{font-size:12.5px;font-weight:500;letter-spacing:.06em;color:var(--accent);margin:0 0 8px}
+.label{font-family:'Hahmlet','Noto Serif KR',serif;font-weight:900;font-size:25px;line-height:1.35;color:var(--navy);margin:0 0 6px}
+.cond{font-size:13.5px;font-weight:500;color:var(--muted);margin:0 0 26px;padding-bottom:16px;border-bottom:2px solid var(--navy)}
+h1{font-family:'Hahmlet','Noto Serif KR',serif;font-weight:900;font-size:29px;line-height:1.4;margin:46px 0 0;text-align:center;color:var(--accent)}
+a{color:var(--accent)}
 article p{margin:0 0 1.15em}
-blockquote{margin:1.4em 0;padding:14px 16px;background:var(--panel);border-left:3px solid var(--accent);font-family:'Noto Sans KR',sans-serif;font-size:15px;line-height:1.8;color:var(--quote)}
-strong{color:var(--strong)}
+blockquote{margin:1.4em 0;padding:14px 16px;background:var(--panel);border-left:4px solid var(--accent);font-size:15px;line-height:1.8}
+strong{font-weight:700;color:var(--navy)}
 article ul{margin:0 0 1.15em;padding-left:1.2em}
 article li{margin:0 0 .4em}
-.end{text-align:center;color:var(--muted);font-size:13px;margin-top:40px;font-family:'Noto Sans KR',sans-serif}
-@media (min-width:660px){.art{margin:24px 0 0}.art img{border-radius:6px}}
+.art{margin:22px -22px 0}
+.art img{display:block;width:100%;height:auto}
+.end{text-align:center;color:var(--muted);font-size:13px;margin:36px 0 0}
+body::after{content:"";display:block;height:200px;border-top:3px solid var(--bg);background:var(--navy) url(flower.svg) center top/min(320px,80vw) auto no-repeat}
+@media (min-width:660px){.art{margin:24px 0 0}}
